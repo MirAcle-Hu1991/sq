@@ -1,0 +1,1 @@
+{"name": "授权器", "short_name": "授权器", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#1b2026", "theme_color": "#1b2026", "icons": [{"src": "icon.png", "sizes": "180x180", "type": "image/png"}]}
